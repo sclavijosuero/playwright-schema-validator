@@ -84,6 +84,7 @@ Playwright plugin for API schema validation. It leverages the `core-ajv-schema-v
   - [LICENSE](#license)
   - [CONTRIBUTING](#contributing)
   - [CHANGELOG](#changelog)
+    - [\[1.1.0\]](#110)
     - [\[1.0.0\]](#100)
     - [\[playwright-ajv-schema-validator 1.0.2\]](#playwright-ajv-schema-validator-102)
 
@@ -761,6 +762,10 @@ Thank you for your support!
 
 
 ## CHANGELOG
+
+### [1.1.0]
+- `@playwright/test` (>=1.62.0) and `pw-api-plugin` (>=2.0.2) are now declared as peer dependencies instead of dev dependencies.
+- Moved `@types/node` from dependencies to dev dependencies.
 
 ### [1.0.0]
 - Initial release of `playwright-schema-validator`, supporting both AJV and ZOD schema validations.
